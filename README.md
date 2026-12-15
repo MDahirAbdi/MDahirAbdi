@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Mohamud Dahir Abdi — developer, builder, lifelong learner. Skills orbit the Somali star." />
+<img src="./hero.svg" width="100%" alt="Mohamud Dahir Abdi — developer, builder, lifelong learner. Skills orbit the Somali star." />
 
 <a href="https://github.com/MDahirAbdi">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&width=620&height=44&lines=Turning+ideas+into+useful+software.;Web.+Mobile.+The+systems+behind+them.;Stay+curious.+Build.+Improve.+Repeat." width="620" alt="Turning ideas into useful software. Web, mobile, and the systems behind them." />
@@ -20,7 +20,7 @@
 ## / boot sequence
 
 <div align="center">
-<img src="./assets/terminal.svg" width="100%" alt="Animated terminal showing who Mohamud is, what he is building and his mindset." />
+<img src="./terminal.svg" width="100%" alt="Animated terminal showing who Mohamud is, what he is building and his mindset." />
 </div>
 
 <br />
@@ -149,6 +149,6 @@ Tools I use and explore to bring ideas to life. The same stack orbits the star a
 
 <br />
 
-<img src="./assets/footer.svg" width="100%" alt="Stay curious. Build. Improve. Repeat." />
+<img src="./footer.svg" width="100%" alt="Stay curious. Build. Improve. Repeat." />
 
 </div>
