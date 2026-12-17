@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="592" viewBox="0 0 380 592" role="img">
+<title>Taran App. Exchange currencies and make payments from your phone. Yiksi Wallet. Manage digital assets, exchange currencies and track wallet activity. Bluesom. Manage service requests, check account activity and get support. Real Estate SaaS &amp; ERP Systems. Manage properties, leases and billing, and automate recurring business tasks.</title>
+<style>@media(prefers-reduced-motion:no-preference){.glint{animation:shine 3s ease-in-out infinite alternate}.turn{animation:spin 16s linear infinite}.type{animation:reveal 1.5s steps(24) both}@keyframes shine{to{opacity:.26}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}}</style>
+<defs><radialGradient id="sky"><stop stop-color="#235eab"/><stop offset=".52" stop-color="#102753"/><stop offset="1" stop-color="#070f20"/></radialGradient><linearGradient id="ice"><stop stop-color="#64ecff"/><stop offset="1" stop-color="#9784ff"/></linearGradient></defs>
+<g transform="translate(0 0)"><rect x="1" y="1" width="378" height="137" rx="14" fill="#0d1729" stroke="#253953"/><circle cx="36" cy="36" r="23" fill="#77d6ff" opacity=".11"/><g transform="translate(36 36)"><path d="M-14 -6h28l-6 -6M14 6h-28l6 6" stroke="#77d6ff" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="70" y="42" font-size="16" fill="#f5f8ff" font-weight="700" text-anchor="start" font-family="Arial, sans-serif">Taran App</text>
+<text x="19" y="83" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">Exchange currencies and make payments from</text>
+<text x="19" y="105" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">your phone.</text>
+</g>
+<g transform="translate(0 151)"><rect x="1" y="1" width="378" height="137" rx="14" fill="#0d1729" stroke="#253953"/><circle cx="36" cy="36" r="23" fill="#67f1cb" opacity=".11"/><g transform="translate(36 36)"><path d="M14 -7h-28v20h28v-20M-14 -7l22 -6v6M14 0h-10v7h10" stroke="#67f1cb" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="70" y="42" font-size="16" fill="#f5f8ff" font-weight="700" text-anchor="start" font-family="Arial, sans-serif">Yiksi Wallet</text>
+<text x="19" y="83" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">Manage digital assets, exchange currencies</text>
+<text x="19" y="105" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">and track wallet activity.</text>
+</g>
+<g transform="translate(0 302)"><rect x="1" y="1" width="378" height="137" rx="14" fill="#0d1729" stroke="#253953"/><circle cx="36" cy="36" r="23" fill="#bdabff" opacity=".11"/><g transform="translate(36 36)"><path d="M-15 -5Q0 -20 15 -5M-10 1Q0 -9 10 1M-5 7Q0 2 5 7M0 12v1" stroke="#bdabff" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="70" y="42" font-size="16" fill="#f5f8ff" font-weight="700" text-anchor="start" font-family="Arial, sans-serif">Bluesom</text>
+<text x="19" y="83" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">Manage service requests, check account</text>
+<text x="19" y="105" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">activity and get support.</text>
+</g>
+<g transform="translate(0 453)"><rect x="1" y="1" width="378" height="137" rx="14" fill="#0d1729" stroke="#253953"/><circle cx="36" cy="36" r="23" fill="#ffcb83" opacity=".11"/><g transform="translate(36 36)"><path d="M-13 12v-24h15v24M2 -6h10v18M-18 12h35M-8 -6h4M-8 0h4M-8 6h4" stroke="#ffcb83" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="70" y="42" font-size="16" fill="#f5f8ff" font-weight="700" text-anchor="start" font-family="Arial, sans-serif">Real Estate SaaS &amp; ERP Systems</text>
+<text x="19" y="83" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">Manage properties, leases and billing, and</text>
+<text x="19" y="105" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">automate recurring business tasks.</text>
+</g>
+</svg>

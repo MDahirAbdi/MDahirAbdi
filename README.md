@@ -1,96 +1,64 @@
-<div align="center">
-
-<img src="./hero.svg" width="100%" alt="Mohamud Dahir Abdi: developer, builder, lifelong learner. Skills orbit the Somali star. Open to freelance and collaboration." />
-
-<br />
-
-<a href="https://linkedin.com/in/MDahirAbdi"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" /></a>
-<a href="https://codepen.io/MDahirAbdi"><img src="https://img.shields.io/badge/CodePen-0D1117?style=for-the-badge&logo=codepen&logoColor=FFFFFF" alt="CodePen" /></a>
-<a href="https://x.com/MDahirAbdi"><img src="https://img.shields.io/badge/Follow%20on%20X-0D1117?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="Follow on X" /></a>
-<a href="mailto:siyaasi54@gmail.com"><img src="https://img.shields.io/badge/Let's%20connect-0D1117?style=for-the-badge&logo=gmail&logoColor=F78166" alt="Let's connect" /></a>
-
-</div>
-
-<br />
-
-## / boot sequence
-
-<div align="center">
-<img src="./terminal.svg" width="100%" alt="Animated terminal: who Mohamud is, what he is building and his mindset." />
-</div>
-
-<br />
-
-## / behind the code
-
-I enjoy the whole journey of building software: understanding a problem, shaping an idea, and turning it into something people can use. My work spans web and mobile, with a growing focus on backend systems, automation, and thoughtful design.
-
-For me, learning is part of the work: asking better questions, trying things out, and improving with every iteration.
-
-```ts
-const mohamud = {
-  role: "Full-stack developer · Web & Mobile",
-  location: "Somalia 🇸🇴",
-
-  buildingWith: ["React Native / Expo", "Next.js", "NestJS & Laravel"],
-  exploring:    ["Swift & Kotlin", "System design", "Backend architecture"],
-  improving:    ["Testing", "Observability", "Mobile CI/CD"],
-
-  openTo: ["Collaboration", "Freelance projects", "Open source"],
-  mindset: "Learn by building. Improve by doing.",
-};
-```
-
-<div align="center">
-<img src="./principles.svg" width="100%" alt="Build with purpose. Ship with care. Stay curious." />
-</div>
-
-<br />
-
-## / the radar
-
-The same object as above, made visible. The inner ring is what I'm building right now, the middle ring is what I'm sharpening, and the outer ring is what I'm exploring next.
-
-<div align="center">
-<img src="./radar.svg" width="100%" alt="Radar chart. Building: React Native/Expo, Next.js, NestJS and Laravel. Improving: testing, observability, mobile CI/CD. Exploring: Swift and Kotlin, system design, backend architecture." />
-</div>
-
-<br />
-
-## / the toolkit
-
-<div align="center">
-<img src="./toolkit.svg" width="100%" alt="Toolkit. Web: React, Next.js, Vue, Tailwind, Three.js. Mobile: React Native, Expo, SwiftUI, Jetpack Compose. Backend: NestJS, Laravel, MySQL, Supabase. Release: Git, GitHub Actions, EAS, Netlify, Vercel." />
-</div>
-
-<br />
-
-## / GitHub, live
-
-<div align="center">
-<img src="./stats.svg" width="100%" alt="Live GitHub statistics and top languages, refreshed daily by a GitHub Action." />
-
-<br /><br />
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake.svg" />
-  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake.svg" width="100%" />
+  <source media="(max-width: 740px)" srcset="./hero-small.svg" />
+  <img width="100%" src="./hero.svg" alt="Soo dhawow · Welcome! Mohamud Dahir Abdi, Full-Stack &amp; Mobile Software Engineer. Open to collaboration." />
 </picture>
 
-</div>
+<p align="center">
+<a href="https://linkedin.com/in/MDahirAbdi">LinkedIn</a> ·
+<a href="https://codepen.io/MDahirAbdi">CodePen</a> ·
+<a href="https://x.com/MDahirAbdi">X</a> ·
+<a href="mailto:siyaasi54@gmail.com">Email me</a>
+</p>
+
+I’m a software engineer based in **Mogadishu, Somalia**. My favorite problems sit between the screen and the server. When a connection drops during a payment, how does someone know whether their money went through? That question shapes how I design both the interface and the API.
+
+<picture>
+  <source media="(max-width: 740px)" srcset="./terminal-small.svg" />
+  <img width="100%" src="./terminal.svg" alt="Mogadishu, Somalia. Building mobile apps and APIs. Learning native mobile development and system design." />
+</picture>
+
+## Featured projects
+
+<picture>
+  <source media="(max-width: 740px)" srcset="./projects-small.svg" />
+  <img width="100%" src="./projects.svg" alt="Taran App. Exchange currencies and make payments from your phone. Yiksi Wallet. Manage digital assets, exchange currencies and track wallet activity. Bluesom. Manage service requests, check account activity and get support. Real Estate SaaS &amp; ERP Systems. Manage properties, leases and billing, and automate recurring business tasks." />
+</picture>
+
+## How I work
+
+<picture>
+  <source media="(max-width: 740px)" srcset="./principles-small.svg" />
+  <img width="100%" src="./principles.svg" alt="Build with purpose. Watch how people work before choosing what to build. Ship with care. Test what happens when a payment is interrupted. Stay curious. Trace a bug from the screen to the API and back." />
+</picture>
+
+## My toolkit
+
+An asterisk marks the technologies I’m learning.
+
+<picture>
+  <source media="(max-width: 740px)" srcset="./toolkit-small.svg" />
+  <img width="100%" src="./toolkit.svg" alt="Languages JavaScript · TypeScript · PHP · Python Swift* · Kotlin* Frontend React · Next.js · Vue.js · Three.js Framer.js · Tailwind CSS · HTML5 · CSS3 Mobile React Native · Expo SwiftUI* · Jetpack Compose* Backend Node.js · NestJS · Laravel REST APIs Data &amp; storage MySQL · PostgreSQL Redis · Supabase DevOps &amp; cloud AWS · Docker · Git · GitHub Actions Railway · Vercel · EAS · Netlify" />
+</picture>
+
+## On my radar
+
+<picture>
+  <source media="(max-width: 740px)" srcset="./radar-small.svg" />
+  <img width="100%" src="./radar.svg" alt="Building with React Native, Expo, NestJS, Vue and Laravel. Improving system design, security, performance, CI/CD and cloud skills. Exploring native mobile and Web3." />
+</picture>
+
+## GitHub activity
+
+<img src="./stats.svg" width="100%" alt="GitHub activity and public repository statistics" />
 
 <details>
-<summary><b>How this README is built</b></summary>
+<summary>How this profile works</summary>
 
-<br />
-
-Every visual here is a hand-written, animated SVG with no JavaScript and no third-party image services. The stats panel is rebuilt every day by a small Python script (`scripts/build_stats.py`) that runs in GitHub Actions, reads public data from the GitHub API, and commits a fresh `stats.svg`. The snake is generated by another workflow. Fork it, change the name, keep building.
+The illustrations are local SVGs. Each one has a still version for readers who prefer reduced motion. A [daily workflow](./.github/workflows/profile.yml) builds the activity panel from GitHub data. [Setup and metric definitions](./scripts/SETUP.md)
 
 </details>
 
-<br />
-
-<div align="center">
-<img src="./footer.svg" width="100%" alt="Stay curious. Build. Improve. Repeat." />
-</div>
+<picture>
+  <source media="(max-width: 740px)" srcset="./footer-small.svg" />
+  <img width="100%" src="./footer.svg" alt="Stay curious. Build. Improve. Repeat." />
+</picture>

@@ -1,23 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 284" width="720" height="284" role="img" aria-label="Animated terminal: who Mohamud is, what he is building, his mindset">
-<rect width="720" height="284" rx="12" fill="#0D1117" stroke="#253449"/><rect width="720" height="36" rx="12" fill="#161B22"/><rect y="22" width="720" height="14" fill="#161B22"/>
-<circle cx="24" cy="18" r="6" fill="#FF5F56"/>
-<circle cx="44" cy="18" r="6" fill="#FFBD2E"/>
-<circle cx="64" cy="18" r="6" fill="#27C93F"/>
-<text x="360.0" y="22" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#8B949E">mohamud@somalia: ~</text>
-<clipPath id="c0"><rect x="0" y="54" width="0" height="26"><animate attributeName="width" values="0;0;720;720;0" keyTimes="0;0.0294;0.0529;.97;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
-<text x="24" y="72" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" clip-path="url(#c0)" xml:space="preserve"><tspan fill="#58A6FF">$ </tspan><tspan fill="#E6EDF3">whoami</tspan></text>
-<clipPath id="c1"><rect x="0" y="80" width="0" height="26"><animate attributeName="width" values="0;0;720;720;0" keyTimes="0;0.0735;0.1868;.97;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
-<text x="24" y="98" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" clip-path="url(#c1)" xml:space="preserve"><tspan fill="#58A6FF">  </tspan><tspan fill="#79C0FF">mohamud — full-stack developer · web &amp; mobile · Somalia</tspan></text>
-<clipPath id="c2"><rect x="0" y="106" width="0" height="26"><animate attributeName="width" values="0;0;720;720;0" keyTimes="0;0.2044;0.2279;.97;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
-<text x="24" y="124" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" clip-path="url(#c2)" xml:space="preserve"><tspan fill="#58A6FF">$ </tspan><tspan fill="#E6EDF3">cat now.txt</tspan></text>
-<clipPath id="c3"><rect x="0" y="132" width="0" height="26"><animate attributeName="width" values="0;0;720;720;0" keyTimes="0;0.2485;0.3659;.97;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
-<text x="24" y="150" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" clip-path="url(#c3)" xml:space="preserve"><tspan fill="#58A6FF">  </tspan><tspan fill="#79C0FF">building   React Native/Expo · Next.js · NestJS · Laravel</tspan></text>
-<clipPath id="c4"><rect x="0" y="158" width="0" height="26"><animate attributeName="width" values="0;0;720;720;0" keyTimes="0;0.3835;0.4679;.97;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
-<text x="24" y="176" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" clip-path="url(#c4)" xml:space="preserve"><tspan fill="#58A6FF">  </tspan><tspan fill="#79C0FF">exploring  Swift &amp; Kotlin · system design</tspan></text>
-<clipPath id="c5"><rect x="0" y="184" width="0" height="26"><animate attributeName="width" values="0;0;720;720;0" keyTimes="0;0.4856;0.5091;.97;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
-<text x="24" y="202" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" clip-path="url(#c5)" xml:space="preserve"><tspan fill="#58A6FF">$ </tspan><tspan fill="#E6EDF3">./mindset</tspan></text>
-<clipPath id="c6"><rect x="0" y="210" width="0" height="26"><animate attributeName="width" values="0;0;720;720;0" keyTimes="0;0.5297;0.6038;.97;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
-<text x="24" y="228" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" clip-path="url(#c6)" xml:space="preserve"><tspan fill="#58A6FF">  </tspan><tspan fill="#7EE787">Learn by building. Improve by doing.</tspan></text>
-<clipPath id="c7"><rect x="0" y="236" width="0" height="26"><animate attributeName="width" values="0;0;720;720;0" keyTimes="0;0.6215;0.6450;.97;1" dur="17.0s" repeatCount="indefinite"/></rect></clipPath>
-<text x="24" y="254" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" clip-path="url(#c7)" xml:space="preserve"><tspan fill="#58A6FF">$ </tspan><tspan fill="#E6EDF3"></tspan></text>
-<rect x="42" y="241" width="9" height="17" fill="#58A6FF"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" role="img">
+<title>Mogadishu, Somalia. Building mobile apps and APIs. Learning native mobile development and system design.</title>
+<style>@media(prefers-reduced-motion:no-preference){.glint{animation:shine 3s ease-in-out infinite alternate}.turn{animation:spin 16s linear infinite}.type{animation:reveal 1.5s steps(24) both}@keyframes shine{to{opacity:.26}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}}</style>
+<defs><radialGradient id="sky"><stop stop-color="#235eab"/><stop offset=".52" stop-color="#102753"/><stop offset="1" stop-color="#070f20"/></radialGradient><linearGradient id="ice"><stop stop-color="#64ecff"/><stop offset="1" stop-color="#9784ff"/></linearGradient></defs>
+<rect x="1" y="1" width="838" height="130" rx="14" fill="#080f1c" stroke="#253953"/><circle cx="22" cy="22" r="5" fill="#ff818b" /><circle cx="39" cy="22" r="5" fill="#ffcb83" /><circle cx="56" cy="22" r="5" fill="#67f1cb" /><text x="81" y="27" font-size="14" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="monospace">mohamud@mogadishu  ~/somalia</text>
+<text x="17" y="56" font-size="17" fill="#77d6ff" font-weight="600" text-anchor="start" font-family="monospace">$ build</text>
+<g class="type"><text x="160" y="56" font-size="17" fill="#f5f8ff" font-weight="400" text-anchor="start" font-family="monospace">Mobile apps &amp; APIs</text>
+</g><text x="17" y="83" font-size="17" fill="#77d6ff" font-weight="600" text-anchor="start" font-family="monospace">$ learn</text>
+<g class="type"><text x="160" y="83" font-size="17" fill="#f5f8ff" font-weight="400" text-anchor="start" font-family="monospace">Native mobile &amp; system design</text>
+</g><text x="17" y="110" font-size="17" fill="#77d6ff" font-weight="600" text-anchor="start" font-family="monospace">$ repeat</text>
+<g class="type"><text x="160" y="110" font-size="17" fill="#f5f8ff" font-weight="400" text-anchor="start" font-family="monospace">Build, test, improve</text>
+</g></svg>

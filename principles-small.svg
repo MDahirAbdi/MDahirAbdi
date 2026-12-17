@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="354" viewBox="0 0 380 354" role="img">
+<title>Build with purpose. Watch how people work before choosing what to build. Ship with care. Test what happens when a payment is interrupted. Stay curious. Trace a bug from the screen to the API and back.</title>
+<style>@media(prefers-reduced-motion:no-preference){.glint{animation:shine 3s ease-in-out infinite alternate}.turn{animation:spin 16s linear infinite}.type{animation:reveal 1.5s steps(24) both}@keyframes shine{to{opacity:.26}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}}</style>
+<defs><radialGradient id="sky"><stop stop-color="#235eab"/><stop offset=".52" stop-color="#102753"/><stop offset="1" stop-color="#070f20"/></radialGradient><linearGradient id="ice"><stop stop-color="#64ecff"/><stop offset="1" stop-color="#9784ff"/></linearGradient></defs>
+<g transform="translate(0 0)"><rect x="1" y="1" width="378" height="108" rx="14" fill="#0d1729" stroke="#253953"/><circle cx="26" cy="30" r="15" fill="none" stroke="#77d6ff"/><g transform="translate(26 30)"><path d="M-12 0h24M0 -12v24" stroke="#77d6ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="53" y="36" font-size="18" fill="#77d6ff" font-weight="700" text-anchor="start" font-family="Arial, sans-serif">Build with purpose</text>
+<text x="16" y="68" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">Watch how people work before choosing what</text>
+<text x="16" y="89" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">to build.</text>
+</g>
+<g transform="translate(0 122)"><rect x="1" y="1" width="378" height="108" rx="14" fill="#0d1729" stroke="#253953"/><circle cx="26" cy="30" r="15" fill="none" stroke="#67f1cb"/><g transform="translate(26 30)"><path d="M-10 0l7 7 14 -16" stroke="#67f1cb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="53" y="36" font-size="18" fill="#67f1cb" font-weight="700" text-anchor="start" font-family="Arial, sans-serif">Ship with care</text>
+<text x="16" y="68" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">Test what happens when a payment is</text>
+<text x="16" y="89" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">interrupted.</text>
+</g>
+<g transform="translate(0 244)"><rect x="1" y="1" width="378" height="108" rx="14" fill="#0d1729" stroke="#253953"/><circle cx="26" cy="30" r="15" fill="none" stroke="#bdabff"/><g transform="translate(26 30)"><path d="M-5 -5Q0 -12 5 -6T0 1v2M0 7v1" stroke="#bdabff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="53" y="36" font-size="18" fill="#bdabff" font-weight="700" text-anchor="start" font-family="Arial, sans-serif">Stay curious</text>
+<text x="16" y="68" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">Trace a bug from the screen to the API and</text>
+<text x="16" y="89" font-size="16" fill="#bbcce2" font-weight="400" text-anchor="start" font-family="Arial, sans-serif">back.</text>
+</g>
+</svg>
