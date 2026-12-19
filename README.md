@@ -30,14 +30,24 @@ I'm a full-stack and mobile software engineer based in Mogadishu, Somalia. I bui
   <img src="assets/project-taran.svg" alt="Taran App. A digital financial services application providing convenient currency exchange, payments and financial transaction experiences." width="100%">
 </picture></a>
 
-<p align="center"><a href="https://taranapp.com/">Website</a> · <a href="https://play.google.com/store/apps/details?id=com.app.taran">Google Play</a> · <a href="https://apps.apple.com/ke/app/taran-app/id6737471388">App Store</a></p>
+<p align="center">
+  <a href="https://taranapp.com/">Website</a>
+  ·
+  <a href="https://play.google.com/store/apps/details?id=com.app.taran">Google Play</a>
+  ·
+  <a href="https://apps.apple.com/ke/app/taran-app/id6737471388">App Store</a>
+</p>
 
 <a href="https://play.google.com/store/apps/details?id=com.app.yiksiWallet"><picture>
   <source media="(max-width: 600px)" srcset="assets/project-wallet-mobile.svg">
   <img src="assets/project-wallet.svg" alt="Yiksi Wallet. A digital wallet application enabling users to manage digital assets, exchange currencies and access financial services." width="100%">
 </picture></a>
 
-<p align="center"><a href="https://play.google.com/store/apps/details?id=com.app.yiksiWallet">Google Play</a> · <a href="https://apps.apple.com/ke/app/yiksi-wallet/id6741709118">App Store</a></p>
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.app.yiksiWallet">Google Play</a>
+  ·
+  <a href="https://apps.apple.com/ke/app/yiksi-wallet/id6741709118">App Store</a>
+</p>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/project-erp-mobile.svg">
@@ -70,30 +80,23 @@ I'm a full-stack and mobile software engineer based in Mogadishu, Somalia. I bui
 ## GitHub statistics
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/stats-mobile.svg">
-  <img src="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/stats.svg" alt="Live GitHub statistics: contributions in the last 12 months, public repositories, stars earned, pull requests, current streak and most-used languages. Updated daily by GitHub Actions." width="100%">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/stats-mobile.svg?v=13">
+  <img src="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/stats.svg?v=13" alt="Live GitHub statistics including contributions, public repositories, stars earned, pull requests, current streak, longest streak and most-used programming languages." width="100%">
 </picture>
 
 ## Activity
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/activity-mobile.svg">
-  <img src="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/activity.svg" alt="Weekly contributions over the last 12 months drawn as a constellation, one star per week." width="100%">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/activity-mobile.svg?v=13">
+  <img src="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/activity.svg?v=13" alt="Weekly GitHub contributions over the last 12 months displayed as a constellation, with one star representing each week." width="100%">
 </picture>
 
 ## Contribution snake
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake-dark.svg">
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake.svg">
-  <img
-    alt="GitHub contribution snake animation"
-    src="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake.svg"
-    width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake.svg">
+  <img src="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake.svg" alt="Animated snake eating my GitHub contributions" width="100%">
 </picture>
 
 <br>
