@@ -81,6 +81,21 @@ I'm a full-stack and mobile software engineer based in Mogadishu, Somalia. I bui
   <img src="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/activity.svg" alt="Weekly contributions over the last 12 months drawn as a constellation, one star per week." width="100%">
 </picture>
 
+## Contribution snake
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake-dark.svg">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake.svg">
+  <img
+    alt="GitHub contribution snake animation"
+    src="https://raw.githubusercontent.com/MDahirAbdi/MDahirAbdi/output/github-snake.svg"
+    width="100%">
+</picture>
+
 <br>
 
 <picture>

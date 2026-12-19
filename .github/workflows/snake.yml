@@ -1,22 +1,70 @@
-name: Generate contribution snake
+name: Generate Profile Assets
+
 on:
-  schedule: [{ cron: "0 */12 * * *" }]
+  schedule:
+    - cron: "0 */12 * * *"
+
   workflow_dispatch:
-  push: { branches: [main] }
+
+  push:
+    branches:
+      - main
+
 permissions:
   contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
+
     steps:
-      - uses: Platane/snk/svg-only@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate GitHub statistics and activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          mkdir -p dist
+          python3 scripts/build_stats.py --out dist
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
+
+      - name: Verify generated assets
+        run: |
+          set -e
+          for file in \
+            stats.svg \
+            stats-mobile.svg \
+            activity.svg \
+            activity-mobile.svg \
+            github-snake.svg \
+            github-snake-dark.svg
+          do
+            test -s "dist/$file"
+            echo "Generated $file"
+          done
+
+      - name: Publish profile assets
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
