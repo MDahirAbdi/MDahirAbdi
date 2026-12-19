@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 78" width="640" height="78">
-<rect width="640" height="78" rx="14" fill="#0d1729"/>
-<circle cx="32" cy="39" r="7" fill="#77d6ff"/>
-<text x="55" y="46" font-family="Arial,sans-serif" font-size="22" fill="#bbcce2">Activity will appear after the first GitHub Actions run.</text>
-</svg>
